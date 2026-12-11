@@ -1,0 +1,21 @@
+[
+  {
+    "namespace": "unreadRefresh",
+    "functions": [
+      {
+        "name": "start",
+        "type": "function",
+        "async": true,
+        "description": "Starts watching folder unread counts and refreshes the matching account rows in every folder pane.",
+        "parameters": []
+      },
+      {
+        "name": "refreshAll",
+        "type": "function",
+        "async": true,
+        "description": "Refreshes every account row in every folder pane right now. Resolves to the number of rows refreshed.",
+        "parameters": []
+      }
+    ]
+  }
+]
